@@ -122,7 +122,7 @@ export default function BeetPage() {
         </p>
 
         <div className="flex flex-col md:flex-row md:justify-between md:items-center gap-6">
-          <div className="md:h-80">
+          <div className="md:h-96">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/BEET_banner.png"
@@ -130,7 +130,7 @@ export default function BeetPage() {
               className="w-full h-auto md:w-auto md:h-full object-contain"
             />
           </div>
-          <div className="md:h-80">
+          <div className="md:h-96">
             <InteriorSlideshow />
           </div>
         </div>
