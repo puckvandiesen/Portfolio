@@ -68,7 +68,7 @@ export default function Project1Page() {
       <section className="mt-[68px] grid md:grid-cols-[60.4%_39.6%] gap-[14px] items-center">
 
         <div className="flex flex-col gap-4 max-w-[76%]">
-          <h2 className="text-[27.6px] font-bold mb-3 -mt-[55px]">
+          <h2 className="text-[27.6px] font-bold mb-3 md:-mt-[55px]">
             {t("Van idee naar werkelijkheid", "From idea to reality")}
           </h2>
 
@@ -94,7 +94,7 @@ export default function Project1Page() {
           </p>
         </div>
 
-        <div className="overflow-hidden rounded-lg aspect-[800/600] -ml-[20px]">
+        <div className="overflow-hidden rounded-lg aspect-[800/600] md:-ml-[20px]">
           <Image
             src="/images/organix_shoot.jpeg"
             alt="Organix fotoshoot"

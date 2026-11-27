@@ -9,7 +9,7 @@ export default function CinecityPage() {
     <main className="max-w-7xl mx-auto px-6 pb-20">
 
       {/* BLOK 1 — INTRO + CONCEPT TEKST, THUMBNAIL */}
-      <section className="grid md:grid-cols-[48%_52%] gap-[150px] items-stretch max-w-6xl mx-auto">
+      <section className="grid md:grid-cols-[48%_52%] gap-10 md:gap-[150px] items-stretch max-w-6xl mx-auto">
 
         {/* LEFT: TEXT SECTION 1 + 2 */}
         <div className="flex flex-col gap-10">

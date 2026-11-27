@@ -34,7 +34,7 @@ export default function RootLayout({
         <GlobalNavbar />
 
         {/* Content */}
-        <div className={isHome ? "" : "p-20 mx-auto mt-10"}>
+        <div className={isHome ? "" : "px-4 py-10 sm:px-10 md:p-20 mx-auto mt-10"}>
           {children}
         </div>
 

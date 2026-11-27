@@ -10,7 +10,7 @@ export default function TypoPosterPage() {
     <main className="max-w-7xl mx-auto px-6 pb-20 -mt-4">
 
       {/* 01 — HEADER */}
-      <section className="grid md:grid-cols-[25.2%_74.8%] gap-[89px] items-start max-w-6xl mx-auto">
+      <section className="grid md:grid-cols-[25.2%_74.8%] gap-10 md:gap-[89px] items-start max-w-6xl mx-auto">
 
         {/* LEFT: ANIMATION */}
         <div className="relative w-full max-w-[421px]">

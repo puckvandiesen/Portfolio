@@ -44,7 +44,7 @@ export default function DwarsPage() {
         </div>
 
         {/* RIGHT: TITLE + INTRO */}
-        <div className="flex flex-col gap-4 mt-[25px] -ml-[30px]">
+        <div className="flex flex-col gap-4 mt-[25px] md:-ml-[30px]">
 
           <h1 className="text-4xl font-bold leading-tight">
             {t("Dwars & Co en de rampenregen", "Dwars & Co and the Storm of Disasters")}
@@ -97,7 +97,7 @@ export default function DwarsPage() {
 
         <Tabs defaultValue="concept">
 
-          <div className="relative ml-[10px] -mt-[20px] flex items-center justify-between gap-4 flex-wrap">
+          <div className="relative ml-[10px] md:-mt-[20px] flex items-center justify-between gap-4 flex-wrap">
             <SectionHeading n="03" title={t("Dompel je onder in het concept", "Immerse yourself in the concept")} />
 
             <TabsList className="bg-transparent p-0 gap-2 h-auto -translate-y-[10px]">

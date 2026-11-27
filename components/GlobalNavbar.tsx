@@ -14,12 +14,12 @@ export default function GlobalNavbar() {
       }`}
     >
       <nav
-        className={`max-w-7xl mx-auto flex items-center justify-between px-8 py-4 text-lg ${
+        className={`max-w-7xl mx-auto flex items-center justify-between gap-2 px-4 sm:px-8 py-4 text-sm sm:text-lg ${
           isHome ? "text-white" : "text-black"
         }`}
       >
         {/* LINKS: menu */}
-        <div className="flex space-x-14 items-center">
+        <div className="flex space-x-3 sm:space-x-14 items-center">
           <a href="/home" className="hover:text-gray-300">Home</a>
           <a href="/ervaring" className="hover:text-gray-300">{t("Ervaring", "Experience")}</a>
           <a href="/portfolio" className="hover:text-gray-300">Portfolio</a>
@@ -29,7 +29,7 @@ export default function GlobalNavbar() {
         <div
           role="group"
           aria-label={t("Taal kiezen", "Choose language")}
-          className={`flex items-center rounded-full border text-sm overflow-hidden ${
+          className={`flex items-center shrink-0 rounded-full border text-xs sm:text-sm overflow-hidden ${
             isHome ? "border-white/70" : "border-black/30"
           }`}
         >
@@ -41,7 +41,7 @@ export default function GlobalNavbar() {
                 type="button"
                 onClick={() => setLang(code)}
                 aria-pressed={active}
-                className={`px-3 py-1 uppercase transition ${
+                className={`px-2 sm:px-3 py-1 uppercase transition ${
                   active
                     ? isHome
                       ? "bg-white text-black"

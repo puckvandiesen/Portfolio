@@ -19,7 +19,7 @@ export default function InOutPage() {
             alt="IN/OUT project"
             width={600}
             height={800}
-            className="w-full max-w-md object-contain -mt-24"
+            className="w-full max-w-md object-contain md:-mt-24"
           />
         </div>
 

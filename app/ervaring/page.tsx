@@ -51,7 +51,7 @@ export default function PersoonlijkPage() {
         alt="decorative star"
         width={120}
         height={120}
-        className="absolute top-0 right-0 w-[190px] h-auto opacity-80 rotate-6"
+        className="hidden sm:block absolute top-0 right-0 w-[190px] h-auto opacity-80 rotate-6"
       />
 
       {/* TITLE */}
@@ -114,17 +114,17 @@ export default function PersoonlijkPage() {
           </p>
         </div>
 
-        <div className="flex gap-3">
-          <Image src="/images/Coffee_1.jpg" alt="" width={200} height={200} className="h-[220px] w-auto object-contain" />
-          <Image src="/images/Coffee_2.jpg" alt="" width={200} height={200} className="h-[220px] w-auto object-contain" />
-          <Image src="/images/Coffee_3.jpg" alt="" width={200} height={200} className="h-[220px] w-auto object-contain" />
-          <Image src="/images/Books.jpg" alt="" width={200} height={200} className="h-[220px] w-auto object-contain" />
+        <div className="flex flex-wrap gap-3 justify-center sm:justify-start">
+          <Image src="/images/Coffee_1.jpg" alt="" width={200} height={200} className="h-28 sm:h-40 md:h-[220px] w-auto object-contain" />
+          <Image src="/images/Coffee_2.jpg" alt="" width={200} height={200} className="h-28 sm:h-40 md:h-[220px] w-auto object-contain" />
+          <Image src="/images/Coffee_3.jpg" alt="" width={200} height={200} className="h-28 sm:h-40 md:h-[220px] w-auto object-contain" />
+          <Image src="/images/Books.jpg" alt="" width={200} height={200} className="h-28 sm:h-40 md:h-[220px] w-auto object-contain" />
         </div>
       </section>
 
       {/* ROTATING DREAM */}
       <section className="flex justify-center mt-8">
-        <div className="flex items-center gap-12 max-w-3xl w-full">
+        <div className="flex flex-col sm:flex-row items-center gap-6 sm:gap-12 max-w-3xl w-full">
 
           <div className="flex-1">
             <p className="text-gray-700 leading-relaxed">
@@ -146,13 +146,13 @@ export default function PersoonlijkPage() {
             </p>
           </div>
 
-          <div className="flex-shrink-0 -mt-4">
+          <div className="flex-shrink-0 sm:-mt-4">
             <Image
               src={items[currentIndex].image}
               alt={t("droom", "dream")}
               width={220}
               height={220}
-              className="object-contain"
+              className="w-32 sm:w-44 md:w-[220px] h-auto object-contain"
             />
           </div>
 
@@ -160,13 +160,13 @@ export default function PersoonlijkPage() {
       </section>
 
       {/* ART / CITY */}
-      <section className="flex gap-10 items-center mt-8">
+      <section className="flex flex-col sm:flex-row gap-6 sm:gap-10 sm:items-center mt-8">
 
-        <div className="flex gap-3">
-          <Image src="/images/Antwerpen.jpg" alt="" width={300} height={400} className="h-[280px] w-auto object-contain" />
-          <Image src="/images/Train.jpg" alt="" width={300} height={400} className="h-[280px] w-auto object-contain" />
-          <Image src="/images/Wall.jpg" alt="" width={300} height={400} className="h-[280px] w-auto object-contain" />
-          <Image src="/images/Art.jpg" alt="" width={300} height={400} className="h-[280px] w-auto object-contain" />
+        <div className="flex flex-wrap gap-3 justify-center sm:justify-start">
+          <Image src="/images/Antwerpen.jpg" alt="" width={300} height={400} className="h-28 sm:h-40 md:h-[280px] w-auto object-contain" />
+          <Image src="/images/Train.jpg" alt="" width={300} height={400} className="h-28 sm:h-40 md:h-[280px] w-auto object-contain" />
+          <Image src="/images/Wall.jpg" alt="" width={300} height={400} className="h-28 sm:h-40 md:h-[280px] w-auto object-contain" />
+          <Image src="/images/Art.jpg" alt="" width={300} height={400} className="h-28 sm:h-40 md:h-[280px] w-auto object-contain" />
         </div>
 
         <p className="text-gray-700 leading-relaxed max-w-sm">
@@ -187,11 +187,11 @@ export default function PersoonlijkPage() {
           )}
         </p>
 
-        <div className="flex justify-center items-center gap-3">
-          <Image src="/images/Thomas.jpg" alt="Thomas" width={350} height={350} className="h-[300px] w-auto object-contain" />
-          <Image src="/images/Ouders.jpg" alt={t("Ouders", "Parents")} width={350} height={350} className="h-[300px] w-auto object-contain" />
-          <Image src="/images/Anke.jpg" alt="Anke" width={350} height={350} className="h-[300px] w-auto object-contain" />
-          <Image src="/images/Oma.jpg" alt={t("Oma", "Grandma")} width={350} height={350} className="h-[300px] w-auto object-contain" />
+        <div className="flex flex-wrap justify-center items-center gap-3">
+          <Image src="/images/Thomas.jpg" alt="Thomas" width={350} height={350} className="h-28 sm:h-40 md:h-[300px] w-auto object-contain" />
+          <Image src="/images/Ouders.jpg" alt={t("Ouders", "Parents")} width={350} height={350} className="h-28 sm:h-40 md:h-[300px] w-auto object-contain" />
+          <Image src="/images/Anke.jpg" alt="Anke" width={350} height={350} className="h-28 sm:h-40 md:h-[300px] w-auto object-contain" />
+          <Image src="/images/Oma.jpg" alt={t("Oma", "Grandma")} width={350} height={350} className="h-28 sm:h-40 md:h-[300px] w-auto object-contain" />
         </div>
       </section>
 

@@ -11,12 +11,12 @@ export default function PortfolioPage() {
   return (
     <main className="max-w-7xl mx-auto px-6 pt-10 pb-16">
 
-      <section className="flex gap-6 items-start">
+      <section className="flex flex-col md:flex-row gap-6 md:items-start">
 
         {/* KOLOM 1 */}
         <div className="flex flex-col gap-12 flex-1">
 
-          <h1 className="text-5xl font-bold text-right -mt-16 pr-6">
+          <h1 className="text-5xl font-bold text-right md:-mt-16 pr-6">
             Portfolio
           </h1>
 
@@ -29,7 +29,7 @@ export default function PortfolioPage() {
                 alt="decorative star"
                 width={300}
                 height={300}
-                className="absolute -left-24 -top-32 w-[270px] opacity-80 -z-10"
+                className="hidden md:block absolute -left-24 -top-32 w-[270px] opacity-80 -z-10"
               />
 
               <Image
@@ -78,7 +78,7 @@ export default function PortfolioPage() {
                 alt="decorative star"
                 width={300}
                 height={300}
-                className="absolute -left-16 -top-12 w-[200px] opacity-80 -rotate-12 -z-10"
+                className="hidden md:block absolute -left-16 -top-12 w-[200px] opacity-80 -rotate-12 -z-10"
               />
 
               <Image
@@ -94,7 +94,7 @@ export default function PortfolioPage() {
         </div>
 
         {/* KOLOM 2 */}
-        <div className="flex flex-col gap-12 flex-1 pt-1 -mt-14">
+        <div className="flex flex-col gap-12 flex-1 pt-1 md:-mt-14">
 
           <p className="text-sm text-gray-700 leading-relaxed text-left max-w-sm">
 {t(
@@ -159,7 +159,7 @@ export default function PortfolioPage() {
         </div>
 
         {/* KOLOM 3 */}
-        <div className="flex flex-col gap-12 flex-1 -mt-10">
+        <div className="flex flex-col gap-12 flex-1 md:-mt-10">
 
           {/* BEET */}
           <Link href="/project_beet" className="group">
@@ -196,7 +196,7 @@ export default function PortfolioPage() {
                 alt="decorative star"
                 width={300}
                 height={300}
-                className="absolute -right-24 -top-16 w-[230px] opacity-80 rotate-6 -z-10"
+                className="hidden md:block absolute -right-24 -top-16 w-[230px] opacity-80 rotate-6 -z-10"
               />
 
               <Image

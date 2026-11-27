@@ -135,7 +135,7 @@ export default function Project2Page() {
 
           {/* RIGHT: PDF DOCUMENTEN */}
           <Tabs defaultValue="concept" className="relative">
-            <TabsList className="absolute -top-14 right-0 bg-transparent p-0 gap-2 h-auto">
+            <TabsList className="mb-4 md:mb-0 md:absolute md:-top-14 md:right-0 bg-transparent p-0 gap-2 h-auto">
               {documents.map((doc) => (
                 <TabsTrigger
                   key={doc.value}
