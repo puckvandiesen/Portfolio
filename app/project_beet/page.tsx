@@ -31,7 +31,7 @@ function InteriorSlideshow() {
     <img
       src={INTERIOR_PHOTOS[index]}
       alt="BEET interieurfoto"
-      className="w-full h-auto md:w-full md:h-full object-contain"
+      className="w-full h-auto md:w-auto md:h-full object-contain"
     />
   )
 }
@@ -121,16 +121,16 @@ export default function BeetPage() {
           )}
         </p>
 
-        <div className="flex flex-col md:flex-row gap-6 w-full">
-          <div className="flex-1 md:h-96 flex items-center justify-center bg-gray-50 rounded-lg overflow-hidden">
+        <div className="relative left-1/2 right-1/2 -mx-[50vw] w-screen flex flex-col md:flex-row md:justify-between md:items-center gap-6">
+          <div className="md:h-80">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/BEET_banner.png"
               alt="BEET Vishandel banner"
-              className="w-full h-auto md:w-full md:h-full object-contain"
+              className="w-full h-auto md:w-auto md:h-full object-contain"
             />
           </div>
-          <div className="flex-1 md:h-96 flex items-center justify-center bg-gray-50 rounded-lg overflow-hidden">
+          <div className="md:h-80">
             <InteriorSlideshow />
           </div>
         </div>
