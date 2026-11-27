@@ -91,8 +91,8 @@ export default function BeetPage() {
 
             <p className="text-gray-700 leading-relaxed">
               {t(
-                "Het proces begon op papier: met de hand getekende visillustraties, geïnspireerd op de keramieken vissen die BEET verkoopt. Deze schetsen zijn vervolgens gedigitaliseerd en uitgewerkt tot volwaardige product artworks, met oog voor kleur, lijnvoering en herkenbaarheid van het merk.",
-                "The process started on paper: hand-drawn fish illustrations, inspired by the ceramic fish BEET sells. These sketches were then digitised and developed into full product artworks, with an eye for colour, linework and brand recognisability."
+                "Het proces begon op papier: met de hand getekende visillustraties, geïnspireerd op de keramieken vissen die BEET verkoopt. Deze schetsen zijn vervolgens gedigitaliseerd en uitgewerkt tot volwaardige product artworks.",
+                "The process started on paper: hand-drawn fish illustrations, inspired by the ceramic fish BEET sells. These sketches were then digitised and developed into full product artworks."
               )}
             </p>
 
