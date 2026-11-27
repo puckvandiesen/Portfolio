@@ -31,7 +31,7 @@ function InteriorSlideshow() {
     <img
       src={INTERIOR_PHOTOS[index]}
       alt="BEET interieurfoto"
-      className="w-full h-auto md:w-auto md:h-full object-contain rounded-lg"
+      className="w-full h-auto md:w-full md:h-full object-contain"
     />
   )
 }
@@ -114,23 +114,23 @@ export default function BeetPage() {
 
         <SectionHeading title={t("In de praktijk", "In the interior")} />
 
-        <p className="text-gray-700 leading-relaxed mb-8 max-w-3xl">
+        <p className="text-gray-700 leading-relaxed mb-8">
           {t(
             "De posters zijn niet alleen digitaal te bewonderen; onderstaande foto's laten zien hoe de illustraties ogen in een echte woonomgeving.",
             "The posters aren't just meant to be admired digitally — the photos below show how the illustrations look in a real living space."
           )}
         </p>
 
-        <div className="flex flex-col md:flex-row gap-6 md:items-start">
-          <div className="w-full md:w-auto md:h-80">
+        <div className="flex flex-col md:flex-row gap-6 w-full">
+          <div className="flex-1 md:h-96 flex items-center justify-center bg-gray-50 rounded-lg overflow-hidden">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/BEET_banner.png"
               alt="BEET Vishandel banner"
-              className="w-full h-auto md:w-auto md:h-full object-contain rounded-lg"
+              className="w-full h-auto md:w-full md:h-full object-contain"
             />
           </div>
-          <div className="w-full md:w-auto md:h-80">
+          <div className="flex-1 md:h-96 flex items-center justify-center bg-gray-50 rounded-lg overflow-hidden">
             <InteriorSlideshow />
           </div>
         </div>
