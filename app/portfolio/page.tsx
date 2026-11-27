@@ -143,6 +143,19 @@ export default function PortfolioPage() {
             </div>
           </Link>
 
+          {/* BEET */}
+          <Link href="/project_beet" className="group">
+            <div>
+              <Image
+                src="/images/lopend_beet.jpeg"
+                alt="Illustraties voor Beet Vishandel"
+                width={500}
+                height={600}
+                className="w-2/3 mx-auto object-cover group-hover:scale-105 transition"
+              />
+            </div>
+          </Link>
+
         </div>
 
         {/* KOLOM 3 */}
@@ -192,6 +205,19 @@ export default function PortfolioPage() {
                 width={500}
                 height={600}
                 className="w-2/3 mx-auto -translate-x-4 object-cover group-hover:scale-105 transition"
+              />
+            </div>
+          </Link>
+
+          {/* JAZZ MIDDELHEIM */}
+          <Link href="/project_jazzmiddelheim" className="group">
+            <div>
+              <Image
+                src="/images/lopend_jazz.png"
+                alt="Posterontwerp voor Jazz Middelheim"
+                width={500}
+                height={600}
+                className="w-2/3 mx-auto object-cover group-hover:scale-105 transition"
               />
             </div>
           </Link>
