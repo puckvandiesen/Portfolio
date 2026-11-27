@@ -71,6 +71,17 @@ export default function JazzMiddelheimPage() {
 
       </section>
 
+      {/* 02 — DE 3 ALTERNATIEVE POSTERS */}
+      <section className="relative left-1/2 right-1/2 -mx-[50vw] w-screen mt-16">
+        <Image
+          src="/images/Jazz_drieluik.png"
+          alt={t("Drie alternatieve posters voor Jazz Middelheim", "Three alternative posters for Jazz Middelheim")}
+          width={1400}
+          height={800}
+          className="w-full object-cover"
+        />
+      </section>
+
     </main>
   )
 }
