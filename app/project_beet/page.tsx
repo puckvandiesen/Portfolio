@@ -42,15 +42,15 @@ export default function BeetPage() {
     <main className="max-w-7xl mx-auto px-6 pb-20">
 
       {/* 01 — HEADER */}
-      <section className="grid md:grid-cols-[29.3%_70.7%] gap-16">
+      <section className="grid md:grid-cols-[37%_63%] gap-16">
 
         {/* LEFT: IMAGE */}
-        <div className="h-full">
+        <div className="h-full flex">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/FLYING-FISH.gif"
             alt="BEET Vishandel illustraties"
-            className="w-full h-full object-cover rounded-lg"
+            className="w-full h-full object-contain rounded-lg"
           />
         </div>
 
