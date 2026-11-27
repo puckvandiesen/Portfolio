@@ -10,16 +10,16 @@ export default function JazzMiddelheimPage() {
     <main className="max-w-7xl mx-auto px-6 pb-20">
 
       {/* 01 — HEADER */}
-      <section className="grid md:grid-cols-[29.3%_70.7%] gap-16 items-start">
+      <section className="grid md:grid-cols-[29.3%_70.7%] gap-16">
 
         {/* LEFT: IMAGE */}
-        <div>
+        <div className="h-full flex">
           <Image
             src="/images/jazz_thumbnail.png"
             alt="Posterontwerp voor Jazz Middelheim"
             width={500}
             height={600}
-            className="w-full object-contain"
+            className="w-full h-full object-contain rounded-lg"
           />
         </div>
 
@@ -38,13 +38,6 @@ export default function JazzMiddelheimPage() {
             {t(
               "Deze opdracht draait om experimenteel ontwerp; niet van tevoren een concreet concept uitdenken maar gewoon aan de slag gaan, dingen proberen en zien of er mooie visuals uitkomen.",
               "This assignment is all about experimental design: not working out a concrete concept beforehand, but simply getting started, trying things out and seeing what visuals come out of it."
-            )}
-          </p>
-
-          <p className="text-gray-700 leading-relaxed">
-            {t(
-              "Uiteindelijk is er voor deze opdracht niet alleen een statische poster uitgewerkt, maar ook een interactieve poster, compleet met visuele briefing voor een technisch developer.",
-              "In the end, this assignment resulted not just in a static poster, but also an interactive poster, complete with a visual briefing for a technical developer."
             )}
           </p>
 
