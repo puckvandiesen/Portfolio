@@ -130,6 +130,19 @@ export default function PortfolioPage() {
             </div>
           </Link>
 
+          {/* HERO */}
+          <Link href="/project_organix" className="group">
+            <div>
+              <Image
+                src="/images/thumbnail_organix.png"
+                alt="HERO Organix"
+                width={500}
+                height={600}
+                className="w-2/3 mx-auto object-cover group-hover:scale-105 transition"
+              />
+            </div>
+          </Link>
+
           {/* MIXED MEDIA */}
           <Link href="/project_mixedmedia" className="group">
             <div>
@@ -205,19 +218,6 @@ export default function PortfolioPage() {
                 width={500}
                 height={600}
                 className="w-2/3 mx-auto -translate-x-4 object-cover group-hover:scale-105 transition"
-              />
-            </div>
-          </Link>
-
-          {/* HERO */}
-          <Link href="/project_organix" className="group">
-            <div>
-              <Image
-                src="/images/thumbnail_organix.png"
-                alt="HERO Organix"
-                width={500}
-                height={600}
-                className="w-2/3 mx-auto object-cover group-hover:scale-105 transition"
               />
             </div>
           </Link>
