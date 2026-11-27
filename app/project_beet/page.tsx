@@ -121,14 +121,18 @@ export default function BeetPage() {
           )}
         </p>
 
-        <div className="grid md:grid-cols-2 gap-6 items-stretch">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/images/BEET_banner.png"
-            alt="BEET Vishandel banner"
-            className="w-full h-full object-cover rounded-lg"
-          />
-          <InteriorSlideshow />
+        <div className="grid md:grid-cols-2 gap-6">
+          <div className="w-full aspect-[1794/938] rounded-lg overflow-hidden bg-gray-100">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/BEET_banner.png"
+              alt="BEET Vishandel banner"
+              className="w-full h-full object-contain"
+            />
+          </div>
+          <div className="w-full aspect-[1794/938] rounded-lg overflow-hidden">
+            <InteriorSlideshow />
+          </div>
         </div>
 
         {/* WEBSITE LINK */}
