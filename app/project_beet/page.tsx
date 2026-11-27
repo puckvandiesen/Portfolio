@@ -121,7 +121,7 @@ export default function BeetPage() {
           )}
         </p>
 
-        <div className="relative left-1/2 right-1/2 -mx-[50vw] w-screen flex flex-col md:flex-row md:justify-between md:items-center gap-6">
+        <div className="flex flex-col md:flex-row md:justify-between md:items-center gap-6">
           <div className="md:h-80">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
