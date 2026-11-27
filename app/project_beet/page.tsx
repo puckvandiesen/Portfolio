@@ -1,6 +1,5 @@
 "use client"
 
-import Image from "next/image"
 import { useLanguage } from "@/lib/i18n"
 import { Tag } from "@/components/project/ProjectUI"
 
@@ -14,11 +13,10 @@ export default function BeetPage() {
 
         {/* LEFT: IMAGE */}
         <div>
-          <Image
-            src="/images/lopend_beet.jpeg"
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/FLYING-FISH.gif"
             alt="Beet Vishandel illustraties"
-            width={500}
-            height={600}
             className="w-full object-contain"
           />
         </div>

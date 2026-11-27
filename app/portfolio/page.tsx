@@ -147,7 +147,7 @@ export default function PortfolioPage() {
           <Link href="/project_beet" className="group">
             <div>
               <Image
-                src="/images/lopend_beet.jpeg"
+                src="/images/FLYING FISH_interieur5.jpg"
                 alt="Illustraties voor Beet Vishandel"
                 width={500}
                 height={600}
