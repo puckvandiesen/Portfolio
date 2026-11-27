@@ -1,6 +1,6 @@
 "use client"
 
-import Image from "next/image"
+import { useEffect, useState } from "react"
 import { useLanguage } from "@/lib/i18n"
 import { SectionHeading, Tag } from "@/components/project/ProjectUI"
 import { Globe } from "lucide-react"
@@ -16,20 +16,30 @@ const INTERIOR_PHOTOS = [
 
 const BEET_WEBSITE_URL = "https://www.beetvishandel.nl/"
 
+function InteriorSlideshow() {
+  const [index, setIndex] = useState(0)
+
+  useEffect(() => {
+    const id = setInterval(() => {
+      setIndex((i) => (i + 1) % INTERIOR_PHOTOS.length)
+    }, 3000)
+    return () => clearInterval(id)
+  }, [])
+
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={INTERIOR_PHOTOS[index]}
+      alt="BEET interieurfoto"
+      className="w-full h-full object-cover rounded-lg"
+    />
+  )
+}
+
 export default function BeetPage() {
   const { t } = useLanguage()
   return (
     <main className="max-w-7xl mx-auto px-6 pb-20">
-
-      {/* 00 — BANNER */}
-      <div className="mb-12 -mt-4">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/images/BEET_banner.png"
-          alt="BEET Vishandel banner"
-          className="w-full object-cover rounded-lg"
-        />
-      </div>
 
       {/* 01 — HEADER */}
       <section className="grid md:grid-cols-[29.3%_70.7%] gap-16 items-start">
@@ -111,17 +121,14 @@ export default function BeetPage() {
           )}
         </p>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
-          {INTERIOR_PHOTOS.map((src, i) => (
-            <Image
-              key={src}
-              src={src}
-              alt={`BEET interieurfoto ${i + 1}`}
-              width={400}
-              height={500}
-              className="w-full h-full object-cover rounded-lg"
-            />
-          ))}
+        <div className="grid md:grid-cols-2 gap-6 items-stretch">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/BEET_banner.png"
+            alt="BEET Vishandel banner"
+            className="w-full h-full object-cover rounded-lg"
+          />
+          <InteriorSlideshow />
         </div>
 
         {/* WEBSITE LINK */}
