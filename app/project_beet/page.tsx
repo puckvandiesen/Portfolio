@@ -121,7 +121,7 @@ export default function BeetPage() {
           )}
         </p>
 
-        <div className="flex flex-col md:flex-row md:items-center gap-6 md:gap-16">
+        <div className="flex flex-col md:flex-row md:items-center gap-6 md:gap-8">
           <div className="md:h-[422px]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -130,7 +130,7 @@ export default function BeetPage() {
               className="w-full h-auto md:w-auto md:h-full object-contain rounded-lg"
             />
           </div>
-          <div className="md:h-[422px] md:ml-6">
+          <div className="md:h-[422px] md:ml-3">
             <InteriorSlideshow />
           </div>
         </div>
