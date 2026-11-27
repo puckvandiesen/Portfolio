@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import { useLanguage } from "@/lib/i18n"
-import { Tag } from "@/components/project/ProjectUI"
+import { SectionHeading, Tag } from "@/components/project/ProjectUI"
 
 export default function JazzMiddelheimPage() {
   const { t } = useLanguage()
@@ -15,8 +15,8 @@ export default function JazzMiddelheimPage() {
         {/* LEFT: IMAGE */}
         <div>
           <Image
-            src="/images/lopend_jazz.png"
-            alt="Jazz Middelheim posterontwerp"
+            src="/images/jazz_thumbnail.png"
+            alt="Posterontwerp voor Jazz Middelheim"
             width={500}
             height={600}
             className="w-full object-contain"
@@ -51,6 +51,27 @@ export default function JazzMiddelheimPage() {
           <div className="flex flex-wrap gap-2 mt-2">
             <Tag>{t("Posterontwerp", "Poster design")}</Tag>
             <Tag>{t("Experimenteel ontwerp", "Experimental design")}</Tag>
+          </div>
+
+          {/* HET PROCES */}
+          <div className="flex flex-col gap-4 mt-4">
+
+            <SectionHeading title={t("Het proces", "The process")} />
+
+            <p className="text-gray-700 leading-relaxed">
+              {t(
+                "De poster is opgebouwd uit ingezoomde linoprints, waarna in Photoshop verder is gespeeld met kleurcorrecties en overlays.",
+                "The poster is built up from zoomed-in linoprints, after which colour corrections and overlays were layered on in Photoshop."
+              )}
+            </p>
+
+            <p className="text-gray-700 leading-relaxed">
+              {t(
+                "Daarnaast zijn er 3 alternatieve posters gemaakt die nog verder zijn ingezoomd; elke poster toont steeds maar een deel van de informatie.",
+                "On top of that, 3 alternative posters were made that are zoomed in even further; each poster only shows part of the information."
+              )}
+            </p>
+
           </div>
 
         </div>
