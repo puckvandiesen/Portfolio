@@ -143,6 +143,11 @@ export default function PortfolioPage() {
             </div>
           </Link>
 
+        </div>
+
+        {/* KOLOM 3 */}
+        <div className="flex flex-col gap-12 flex-1 -mt-10">
+
           {/* BEET */}
           <Link href="/project_beet" className="group">
             <div>
@@ -155,11 +160,6 @@ export default function PortfolioPage() {
               />
             </div>
           </Link>
-
-        </div>
-
-        {/* KOLOM 3 */}
-        <div className="flex flex-col gap-12 flex-1 -mt-10">
 
           {/* NAAKT */}
           <Link href="/project_naakt" className="group">
