@@ -1,12 +1,36 @@
 "use client"
 
+import Image from "next/image"
 import { useLanguage } from "@/lib/i18n"
-import { Tag } from "@/components/project/ProjectUI"
+import { SectionHeading, Tag } from "@/components/project/ProjectUI"
+import { Globe } from "lucide-react"
+
+const INTERIOR_PHOTOS = [
+  "/images/FLYING FISH_interieur1.jpg",
+  "/images/FLYING FISH_interieur2.jpg",
+  "/images/FLYING FISH_interieur3.jpg",
+  "/images/FLYING FISH_interieur4.jpg",
+  "/images/FLYING FISH_interieur5.jpg",
+  "/images/FLYING FISH_interieur6.jpg",
+]
+
+// TODO: vervang door de echte link naar de BEET-website.
+const BEET_WEBSITE_URL = "#"
 
 export default function BeetPage() {
   const { t } = useLanguage()
   return (
     <main className="max-w-7xl mx-auto px-6 pb-20">
+
+      {/* 00 — BANNER */}
+      <div className="mb-12 -mt-4">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/images/BEET_banner.png"
+          alt="BEET Vishandel banner"
+          className="w-full object-cover rounded-lg"
+        />
+      </div>
 
       {/* 01 — HEADER */}
       <section className="grid md:grid-cols-[29.3%_70.7%] gap-16 items-start">
@@ -16,7 +40,7 @@ export default function BeetPage() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/FLYING-FISH.gif"
-            alt="Beet Vishandel illustraties"
+            alt="BEET Vishandel illustraties"
             className="w-full object-contain"
           />
         </div>
@@ -25,7 +49,7 @@ export default function BeetPage() {
         <div className="flex flex-col gap-4 max-w-2xl">
 
           <h1 className="text-4xl font-bold leading-tight">
-            {t("Illustraties voor Beet Vishandel", "Illustrations for Beet Vishandel")}
+            {t("Illustraties voor BEET Vishandel", "Illustrations for BEET Vishandel")}
           </h1>
 
           <p className="text-xs tracking-widest uppercase text-gray-500">
@@ -34,8 +58,8 @@ export default function BeetPage() {
 
           <p className="text-gray-700 leading-relaxed">
             {t(
-              "Beet is een online shop die handelt in decoratieve, keramieke vissen. Deze worden handgemaakt in Italië en dit proces kan daarom nog wel eens op zich laten wachten, om deze reden wil Beet ook makkelijker produceerbare producten gaan verkopen. De eerste stap is de juiste stijl vinden, illustraties en artworks maken, de volgende stap is productie.",
-              "Beet is an online shop selling decorative ceramic fish. These are handmade in Italy, so the process can sometimes take a while — which is why Beet also wants to start selling products that are easier to produce. The first step is finding the right style and creating illustrations and artwork, the next step is production."
+              "BEET is een online shop die handelt in decoratieve, keramieke vissen. Deze worden handgemaakt in Italië en dit proces kan daarom nog wel eens op zich laten wachten, om deze reden wil BEET ook makkelijker produceerbare producten gaan verkopen. De eerste stap is de juiste stijl vinden, illustraties en artworks maken, de volgende stap is productie.",
+              "BEET is an online shop selling decorative ceramic fish. These are handmade in Italy, so the process can sometimes take a while — which is why BEET also wants to start selling products that are easier to produce. The first step is finding the right style and creating illustrations and artwork, the next step is production."
             )}
           </p>
 
@@ -51,7 +75,82 @@ export default function BeetPage() {
             <Tag>{t("Productontwerp", "Product design")}</Tag>
           </div>
 
+          {/* VAN SCHETS TOT POSTER */}
+          <div className="flex flex-col gap-4 mt-4">
+
+            <SectionHeading title={t("Van schets tot poster", "From sketch to poster")} />
+
+            <p className="text-gray-700 leading-relaxed">
+              {t(
+                "Het proces begon op papier: met de hand getekende visillustraties, geïnspireerd op de keramieken vissen die BEET verkoopt. Deze schetsen zijn vervolgens gedigitaliseerd en uitgewerkt tot volwaardige product artworks, met oog voor kleur, lijnvoering en herkenbaarheid van het merk.",
+                "The process started on paper: hand-drawn fish illustrations, inspired by the ceramic fish BEET sells. These sketches were then digitised and developed into full product artworks, with an eye for colour, linework and brand recognisability."
+              )}
+            </p>
+
+            <p className="text-gray-700 leading-relaxed">
+              {t(
+                "Vanuit deze artworks zijn de eerste posters ontstaan, die inmiddels gelanceerd zijn op de website van BEET.",
+                "From these artworks the first posters were created, which have since launched on BEET's website."
+              )}
+            </p>
+
+          </div>
+
         </div>
+
+      </section>
+
+      {/* 02 — IN DE PRAKTIJK */}
+      <section className="mt-16">
+
+        <SectionHeading title={t("In de praktijk", "In the interior")} />
+
+        <p className="text-gray-700 leading-relaxed mb-8 max-w-3xl">
+          {t(
+            "De posters zijn niet alleen digitaal te bewonderen; onderstaande foto's laten zien hoe de illustraties ogen in een echte woonomgeving.",
+            "The posters aren't just meant to be admired digitally — the photos below show how the illustrations look in a real living space."
+          )}
+        </p>
+
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
+          {INTERIOR_PHOTOS.map((src, i) => (
+            <Image
+              key={src}
+              src={src}
+              alt={`BEET interieurfoto ${i + 1}`}
+              width={400}
+              height={500}
+              className="w-full h-full object-cover rounded-lg"
+            />
+          ))}
+        </div>
+
+        {/* WEBSITE LINK */}
+        <div className="flex items-center gap-3 mt-8">
+
+          <p className="text-[15.4px] text-gray-700">
+            {t("Psst, bekijk de posters ook eens op de website!", "Psst, check out the posters on the website too!")}
+          </p>
+
+          <a href={BEET_WEBSITE_URL} target="_blank" rel="noopener noreferrer">
+            <Globe className="w-8 h-8 text-gray-700 hover:scale-110 transition" />
+          </a>
+
+        </div>
+
+      </section>
+
+      {/* 03 — NOG IN ONTWIKKELING */}
+      <section className="mt-16 max-w-3xl">
+
+        <SectionHeading title={t("Nog in ontwikkeling", "Still in development")} />
+
+        <p className="text-gray-700 leading-relaxed">
+          {t(
+            "Dit project is nog niet afgerond. Naast de posters worden de illustraties op dit moment doorontwikkeld naar een bredere productlijn: er komen nog mokken, kussens, boekenleggers en poefjes aan, allemaal voorzien van dezelfde visillustraties.",
+            "This project isn't finished yet. Besides the posters, the illustrations are currently being developed into a wider product line: mugs, pillows, bookmarks and poufs are still to come, all featuring the same fish illustrations."
+          )}
+        </p>
 
       </section>
 

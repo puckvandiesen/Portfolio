@@ -166,7 +166,7 @@ export default function PortfolioPage() {
             <div>
               <Image
                 src="/images/FLYING FISH_interieur5.jpg"
-                alt="Illustraties voor Beet Vishandel"
+                alt="Illustraties voor BEET Vishandel"
                 width={500}
                 height={600}
                 className="w-2/3 mx-auto object-cover group-hover:scale-105 transition"
