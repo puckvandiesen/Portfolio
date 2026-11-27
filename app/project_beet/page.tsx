@@ -14,8 +14,7 @@ const INTERIOR_PHOTOS = [
   "/images/FLYING FISH_interieur6.jpg",
 ]
 
-// TODO: vervang door de echte link naar de BEET-website.
-const BEET_WEBSITE_URL = "#"
+const BEET_WEBSITE_URL = "https://www.beetvishandel.nl/"
 
 export default function BeetPage() {
   const { t } = useLanguage()
