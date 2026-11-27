@@ -146,7 +146,7 @@ export default function HomePage() {
         {/* Coffee */}
         <div
           className={`hero-doodle ${showDoodles ? "is-visible" : ""}`}
-          style={{ left: "35%", top: "12%", width: "280px", rotate: "-25deg" }}
+          style={{ left: "18%", top: "57%", width: "280px", rotate: "-25deg" }}
         >
           <img src="/Images/coffee.png" className="hero-doodle-inner" />
         </div>
