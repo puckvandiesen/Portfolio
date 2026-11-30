@@ -27,7 +27,7 @@ function LogoSlideshow() {
     <img
       src={LOGO_VARIATIONS[index]}
       alt="Logovariatie Fontys Minor Motorsport Engineering"
-      className="w-full h-full object-contain rounded-lg"
+      className="max-w-full max-h-full object-contain rounded-lg"
     />
   )
 }
@@ -38,7 +38,7 @@ export default function MmePage() {
     <main className="max-w-7xl mx-auto px-6 pb-20">
 
       {/* 01 — HEADER */}
-      <section className="grid md:grid-cols-[37%_63%] gap-16">
+      <section className="grid md:grid-cols-[48%_52%] gap-16">
 
         {/* LEFT: THUMBNAIL */}
         <div className="h-full flex">
@@ -51,7 +51,7 @@ export default function MmePage() {
         </div>
 
         {/* RIGHT: TITLE + INTRO */}
-        <div className="flex flex-col gap-4 max-w-2xl">
+        <div className="flex flex-col gap-4 max-w-md">
 
           <h1 className="text-4xl font-bold leading-tight">
             {t("Fontys Minor Motorsport Engineering", "Fontys Minor Motorsport Engineering")}
@@ -112,7 +112,7 @@ export default function MmePage() {
           </div>
 
           {/* RIGHT: LOGO SLIDESHOW */}
-          <div className="h-full flex">
+          <div className="h-full flex items-center justify-center">
             <LogoSlideshow />
           </div>
 
