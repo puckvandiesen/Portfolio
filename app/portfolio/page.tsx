@@ -156,6 +156,19 @@ export default function PortfolioPage() {
             </div>
           </Link>
 
+          {/* FONTYS MINOR MOTORSPORT ENGINEERING */}
+          <Link href="/project_mme" className="group">
+            <div>
+              <Image
+                src="/images/MME_logo.jpg"
+                alt="Fontys Minor Motorsport Engineering"
+                width={500}
+                height={600}
+                className="w-2/3 mx-auto object-cover group-hover:scale-105 transition"
+              />
+            </div>
+          </Link>
+
         </div>
 
         {/* KOLOM 3 */}
