@@ -27,7 +27,8 @@ function LogoSlideshow() {
     <img
       src={LOGO_VARIATIONS[index]}
       alt="Logovariatie Fontys Minor Motorsport Engineering"
-      className="max-w-full max-h-full object-contain rounded-lg"
+      className="h-auto object-contain rounded-lg"
+      style={{ width: "80%" }}
     />
   )
 }
@@ -41,12 +42,13 @@ export default function MmePage() {
       <section className="grid md:grid-cols-[48%_52%] gap-16">
 
         {/* LEFT: THUMBNAIL */}
-        <div className="h-full flex">
+        <div className="h-full flex items-center justify-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/MME_logo.jpg"
             alt="Fontys Minor Motorsport Engineering"
-            className="w-full h-full object-contain rounded-lg"
+            className="h-auto object-contain rounded-lg"
+            style={{ width: "70%" }}
           />
         </div>
 
