@@ -68,18 +68,18 @@ export default function MmePage() {
             )}
           </p>
 
+          <div className="flex flex-wrap gap-2 mt-2">
+            <Tag>{t("Branding", "Branding")}</Tag>
+            <Tag>{t("Livery design", "Livery design")}</Tag>
+            <Tag>{t("Freelance", "Freelance")}</Tag>
+          </div>
+
           <p className="text-gray-700 leading-relaxed">
             {t(
               "Doordat ik al jarenlang bij dit team betrokken ben, ken ik de visuele identiteit en de wensen van de opdrachtgever goed. Dat maakt het makkelijker om elk nieuw project soepel te laten aansluiten op wat er al staat.",
               "Having been involved with this team for years, I know the visual identity and the client's preferences well. That makes it easier for every new project to fit smoothly with what's already there."
             )}
           </p>
-
-          <div className="flex flex-wrap gap-2 mt-2">
-            <Tag>{t("Branding", "Branding")}</Tag>
-            <Tag>{t("Livery design", "Livery design")}</Tag>
-            <Tag>{t("Freelance", "Freelance")}</Tag>
-          </div>
 
         </div>
 
@@ -90,12 +90,7 @@ export default function MmePage() {
 
         <div className="grid md:grid-cols-[40%_60%] gap-16">
 
-          {/* LEFT: LOGO SLIDESHOW */}
-          <div className="h-full flex">
-            <LogoSlideshow />
-          </div>
-
-          {/* RIGHT: TITLE + TEXT */}
+          {/* LEFT: TITLE + TEXT */}
           <div className="flex flex-col gap-4">
 
             <SectionHeading title={t("Rebranding", "Rebranding")} />
@@ -116,6 +111,11 @@ export default function MmePage() {
 
           </div>
 
+          {/* RIGHT: LOGO SLIDESHOW */}
+          <div className="h-full flex">
+            <LogoSlideshow />
+          </div>
+
         </div>
 
       </section>
@@ -125,7 +125,17 @@ export default function MmePage() {
 
         <div className="grid md:grid-cols-[40%_60%] gap-16">
 
-          {/* LEFT: TITLE + TEXT */}
+          {/* LEFT: LIVERY IMAGE */}
+          <div className="h-full flex">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/livery.jpg"
+              alt="Race car livery voor de Mazda MX-5 Cup"
+              className="w-full h-full object-contain rounded-lg"
+            />
+          </div>
+
+          {/* RIGHT: TITLE + TEXT */}
           <div className="flex flex-col gap-4">
 
             <SectionHeading title={t("Race car livery", "Race car livery")} />
@@ -144,16 +154,6 @@ export default function MmePage() {
               )}
             </p>
 
-          </div>
-
-          {/* RIGHT: LIVERY IMAGE */}
-          <div className="h-full flex">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/images/livery.jpg"
-              alt="Race car livery voor de Mazda MX-5 Cup"
-              className="w-full h-full object-contain rounded-lg"
-            />
           </div>
 
         </div>
