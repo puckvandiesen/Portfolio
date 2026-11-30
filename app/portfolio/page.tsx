@@ -55,12 +55,12 @@ export default function PortfolioPage() {
             </div>
           </Link>
 
-          {/* FONTYS MINOR MOTORSPORT ENGINEERING */}
-          <Link href="/project_mme" className="group">
+          {/* HERO */}
+          <Link href="/project_organix" className="group">
             <div>
               <Image
-                src="/images/MME_logo.jpg"
-                alt="Fontys Minor Motorsport Engineering"
+                src="/images/thumbnail_organix.png"
+                alt="HERO Organix"
                 width={500}
                 height={600}
                 className="w-2/3 mx-auto object-cover group-hover:scale-105 transition"
@@ -143,12 +143,12 @@ export default function PortfolioPage() {
             </div>
           </Link>
 
-          {/* HERO */}
-          <Link href="/project_organix" className="group">
+          {/* FONTYS MINOR MOTORSPORT ENGINEERING */}
+          <Link href="/project_mme" className="group">
             <div>
               <Image
-                src="/images/thumbnail_organix.png"
-                alt="HERO Organix"
+                src="/images/MME_logo.jpg"
+                alt="Fontys Minor Motorsport Engineering"
                 width={500}
                 height={600}
                 className="w-2/3 mx-auto object-cover group-hover:scale-105 transition"
