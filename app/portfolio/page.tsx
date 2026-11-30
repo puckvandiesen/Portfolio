@@ -55,6 +55,19 @@ export default function PortfolioPage() {
             </div>
           </Link>
 
+          {/* FONTYS MINOR MOTORSPORT ENGINEERING */}
+          <Link href="/project_mme" className="group">
+            <div>
+              <Image
+                src="/images/MME_logo.jpg"
+                alt="Fontys Minor Motorsport Engineering"
+                width={500}
+                height={600}
+                className="w-2/3 mx-auto object-cover group-hover:scale-105 transition"
+              />
+            </div>
+          </Link>
+
           {/* IN/OUT — tijdelijk verborgen, pagina blijft in de code staan voor later
           <Link href="/project_inout" className="group">
             <div>
@@ -152,19 +165,6 @@ export default function PortfolioPage() {
                 width={500}
                 height={600}
                 className="w-2/3 mx-auto translate-x-4 object-cover group-hover:scale-105 transition"
-              />
-            </div>
-          </Link>
-
-          {/* FONTYS MINOR MOTORSPORT ENGINEERING */}
-          <Link href="/project_mme" className="group">
-            <div>
-              <Image
-                src="/images/MME_logo.jpg"
-                alt="Fontys Minor Motorsport Engineering"
-                width={500}
-                height={600}
-                className="w-2/3 mx-auto object-cover group-hover:scale-105 transition"
               />
             </div>
           </Link>
