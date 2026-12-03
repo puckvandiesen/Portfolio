@@ -4,6 +4,31 @@ import Image from "next/image"
 import { useEffect, useState } from "react"
 import { useLanguage } from "@/lib/i18n"
 
+function AutoSlideshow({
+  images,
+  className,
+  intervalMs = 3000,
+}: {
+  images: { src: string; alt: string }[]
+  className: string
+  intervalMs?: number
+}) {
+  const [index, setIndex] = useState(0)
+
+  useEffect(() => {
+    const id = setInterval(() => {
+      setIndex((i) => (i + 1) % images.length)
+    }, intervalMs)
+    return () => clearInterval(id)
+  }, [images.length, intervalMs])
+
+  return (
+    <div className={`relative ${className}`}>
+      <Image src={images[index].src} alt={images[index].alt} fill className="object-cover" />
+    </div>
+  )
+}
+
 export default function PersoonlijkPage() {
   const { t } = useLanguage()
   const items = [
@@ -51,7 +76,7 @@ export default function PersoonlijkPage() {
         alt="decorative star"
         width={120}
         height={120}
-        className="hidden sm:block absolute top-0 right-0 w-[190px] h-auto opacity-80 rotate-6"
+        className="hidden sm:block absolute -z-10 h-auto opacity-80 rotate-6 w-16 -top-10 right-0 md:w-28 md:-top-4 lg:w-28 lg:-top-6 xl:w-[190px] xl:top-0"
       />
 
       {/* TITLE */}
@@ -79,7 +104,7 @@ export default function PersoonlijkPage() {
           )}{" "}
           
           <a
-            href="/files/CV_Puck_van_Diesen.pdf"
+            href="/Files/Resume_PuckvanDiesen.pdf"
             download
             className="font-bold underline hover:opacity-70 transition"
           >
@@ -90,37 +115,57 @@ export default function PersoonlijkPage() {
       </section>
 
       {/* COFFEE + BOOKS */}
-      <section className="grid md:grid-cols-[40%_60%] gap-8 items-start mt-8">
-        <div>
-          <h2 className="text-2xl font-semibold mb-4">
-            {t(
-              "Een sneak peek in mijn camerarol!",
-              "A sneak peek into my camera roll!"
-            )}
-          </h2>
+      <div className="mt-8">
+        <h2 className="text-2xl font-semibold mb-4">
+          {t(
+            "Een sneak peek in mijn camerarol!",
+            "A sneak peek into my camera roll!"
+          )}
+        </h2>
 
-          <p className="text-gray-700 leading-relaxed mb-4">
-            {t(
-              "Na 4 jaar barista te zijn geweest kan ik ontzettend genieten van een lekker kopje koffie, zeker als ik deze zelf heb gemaakt met wat mooie latte art! Ik herinner me nog goed hoe trots ik was toen mijn allereerste latte art-pogingen eindelijk lukten!",
-              "After 4 years as a barista, I can really enjoy a good cup of coffee, especially when I’ve made it myself with some beautiful latte art! I still remember how proud I was when my very first latte art attempts finally worked out!"
-            )}
-          </p>
+        <section className="grid md:grid-cols-[40%_60%] gap-8 items-stretch">
+          <div>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              {t(
+                "Na 4 jaar barista te zijn geweest kan ik ontzettend genieten van een lekker kopje koffie, zeker als ik deze zelf heb gemaakt met wat mooie latte art! Ik herinner me nog goed hoe trots ik was toen mijn allereerste latte art-pogingen eindelijk lukten!",
+                "After 4 years as a barista, I can really enjoy a good cup of coffee, especially when I’ve made it myself with some beautiful latte art! I still remember how proud I was when my very first latte art attempts finally worked out!"
+              )}
+            </p>
 
-          <p className="text-gray-700 leading-relaxed">
-            {t(
-              "Zoals je kan zien hou ik ook erg van boeken, dit is altijd al zo geweest. Als klein meisje zat ik altijd met mijn neus in een boek of met een kleurpotlood in mijn hand.",
-              "As you can see, I also love books, and I always have. As a little girl I always had my nose in a book or a coloured pencil in my hand."
-            )}
-          </p>
-        </div>
+            <p className="text-gray-700 leading-relaxed">
+              {t(
+                "Zoals je kan zien hou ik ook erg van boeken, dit is altijd al zo geweest. Als klein meisje zat ik altijd met mijn neus in een boek of met een kleurpotlood in mijn hand.",
+                "As you can see, I also love books, and I always have. As a little girl I always had my nose in a book or a coloured pencil in my hand."
+              )}
+            </p>
+          </div>
 
-        <div className="flex flex-wrap gap-3 justify-center sm:justify-start">
-          <Image src="/images/Coffee_1.jpg" alt="" width={200} height={200} className="h-28 sm:h-40 md:h-[220px] w-auto object-contain" />
-          <Image src="/images/Coffee_2.jpg" alt="" width={200} height={200} className="h-28 sm:h-40 md:h-[220px] w-auto object-contain" />
-          <Image src="/images/Coffee_3.jpg" alt="" width={200} height={200} className="h-28 sm:h-40 md:h-[220px] w-auto object-contain" />
-          <Image src="/images/Books.jpg" alt="" width={200} height={200} className="h-28 sm:h-40 md:h-[220px] w-auto object-contain" />
-        </div>
-      </section>
+          <AutoSlideshow
+            className="sm:hidden h-56 aspect-[3/4] mx-auto"
+            images={[
+              { src: "/images/Coffee_1.jpg", alt: "" },
+              { src: "/images/Coffee_2.jpg", alt: "" },
+              { src: "/images/Coffee_3.jpg", alt: "" },
+              { src: "/images/Books.jpg", alt: "" },
+            ]}
+          />
+
+          <div className="hidden sm:flex gap-2 sm:gap-3 sm:h-64 md:h-full">
+            <div className="relative h-full flex-1 min-w-0">
+              <Image src="/images/Coffee_1.jpg" alt="" fill className="object-cover" />
+            </div>
+            <div className="relative h-full flex-1 min-w-0">
+              <Image src="/images/Coffee_2.jpg" alt="" fill className="object-cover" />
+            </div>
+            <div className="relative h-full flex-1 min-w-0">
+              <Image src="/images/Coffee_3.jpg" alt="" fill className="object-cover" />
+            </div>
+            <div className="relative h-full flex-1 min-w-0">
+              <Image src="/images/Books.jpg" alt="" fill className="object-cover" />
+            </div>
+          </div>
+        </section>
+      </div>
 
       {/* ROTATING DREAM */}
       <section className="flex justify-center mt-8">
@@ -162,14 +207,32 @@ export default function PersoonlijkPage() {
       {/* ART / CITY */}
       <section className="flex flex-col sm:flex-row gap-6 sm:gap-10 sm:items-center mt-8">
 
-        <div className="flex flex-wrap gap-3 justify-center sm:justify-start">
-          <Image src="/images/Antwerpen.jpg" alt="" width={300} height={400} className="h-28 sm:h-40 md:h-[280px] w-auto object-contain" />
-          <Image src="/images/Train.jpg" alt="" width={300} height={400} className="h-28 sm:h-40 md:h-[280px] w-auto object-contain" />
-          <Image src="/images/Wall.jpg" alt="" width={300} height={400} className="h-28 sm:h-40 md:h-[280px] w-auto object-contain" />
-          <Image src="/images/Art.jpg" alt="" width={300} height={400} className="h-28 sm:h-40 md:h-[280px] w-auto object-contain" />
+        <AutoSlideshow
+          className="order-2 sm:order-1 sm:hidden h-56 aspect-[9/16] mx-auto"
+          images={[
+            { src: "/images/Antwerpen.jpg", alt: "" },
+            { src: "/images/Train.jpg", alt: "" },
+            { src: "/images/Wall.jpg", alt: "" },
+            { src: "/images/Art.jpg", alt: "" },
+          ]}
+        />
+
+        <div className="order-2 sm:order-1 hidden sm:flex gap-2 sm:gap-3 sm:h-40 md:h-56 sm:justify-start">
+          <div className="relative h-full aspect-[9/16]">
+            <Image src="/images/Antwerpen.jpg" alt="" fill className="object-cover" />
+          </div>
+          <div className="relative h-full aspect-[9/16]">
+            <Image src="/images/Train.jpg" alt="" fill className="object-cover" />
+          </div>
+          <div className="relative h-full aspect-[9/16]">
+            <Image src="/images/Wall.jpg" alt="" fill className="object-cover" />
+          </div>
+          <div className="relative h-full aspect-[9/16]">
+            <Image src="/images/Art.jpg" alt="" fill className="object-cover" />
+          </div>
         </div>
 
-        <p className="text-gray-700 leading-relaxed max-w-sm">
+        <p className="order-1 sm:order-2 text-gray-700 leading-relaxed max-w-sm">
           {t(
             "Ik vind het heerlijk om overal kleine kunstwerkjes te vinden. Of dit nu daadwerkelijke posters, stickers, muurschilderingen etc. zijn, of ‘gewoon’ een hele mooie zonsondergang. Als het er mooi uitziet en mijn aandacht trekt zal er gegarandeerd een foto van worden gemaakt.",
             "I love finding little works of art everywhere. Whether they’re actual posters, stickers, murals etc., or ‘just’ a really beautiful sunset. If it looks beautiful and catches my eye, I’m guaranteed to take a photo of it."
@@ -187,11 +250,29 @@ export default function PersoonlijkPage() {
           )}
         </p>
 
-        <div className="flex flex-wrap justify-center items-center gap-3">
-          <Image src="/images/Thomas.jpg" alt="Thomas" width={350} height={350} className="h-28 sm:h-40 md:h-[300px] w-auto object-contain" />
-          <Image src="/images/Ouders.jpg" alt={t("Ouders", "Parents")} width={350} height={350} className="h-28 sm:h-40 md:h-[300px] w-auto object-contain" />
-          <Image src="/images/Anke.jpg" alt="Anke" width={350} height={350} className="h-28 sm:h-40 md:h-[300px] w-auto object-contain" />
-          <Image src="/images/Oma.jpg" alt={t("Oma", "Grandma")} width={350} height={350} className="h-28 sm:h-40 md:h-[300px] w-auto object-contain" />
+        <AutoSlideshow
+          className="sm:hidden h-56 aspect-[4/5] mx-auto"
+          images={[
+            { src: "/images/Thomas.jpg", alt: "Thomas" },
+            { src: "/images/Ouders.jpg", alt: t("Ouders", "Parents") },
+            { src: "/images/Anke.jpg", alt: "Anke" },
+            { src: "/images/Oma.jpg", alt: t("Oma", "Grandma") },
+          ]}
+        />
+
+        <div className="hidden sm:flex justify-center gap-2 sm:gap-3 sm:h-40 md:h-56">
+          <div className="relative h-full aspect-[4/5]">
+            <Image src="/images/Thomas.jpg" alt="Thomas" fill className="object-cover" />
+          </div>
+          <div className="relative h-full aspect-[4/5]">
+            <Image src="/images/Ouders.jpg" alt={t("Ouders", "Parents")} fill className="object-cover" />
+          </div>
+          <div className="relative h-full aspect-[4/5]">
+            <Image src="/images/Anke.jpg" alt="Anke" fill className="object-cover" />
+          </div>
+          <div className="relative h-full aspect-[4/5]">
+            <Image src="/images/Oma.jpg" alt={t("Oma", "Grandma")} fill className="object-cover" />
+          </div>
         </div>
       </section>
 
